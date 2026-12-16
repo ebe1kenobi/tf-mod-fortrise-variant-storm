@@ -1,6 +1,6 @@
 {
   "name": "Storm",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "author": "ebe1.kenobi",
   "description": "Variant: pitch black, a thunderstorm overhead. Every few seconds a lightning bolt lights the whole tower for a split second - in between, you play from memory and by ear.",
   "dll": "TFModFortRiseVariantStorm.dll",
@@ -9,5 +9,10 @@
       "name": "FortRise",
       "version": "5.3.3"
     }
-  ]
+  ],
+  "update": {
+    "gamebanana": {
+      "id": 758007
+    }
+  }
 }
